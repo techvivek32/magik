@@ -1,0 +1,11 @@
+{
+  "buildCommand": "cd magiklights/client && npm run build",
+  "outputDirectory": "magiklights/client/dist",
+  "installCommand": "cd magiklights/client && npm install",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
